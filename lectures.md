@@ -41,6 +41,6 @@ SLP = [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/)
 | 23 | Nov 23 | Interpretability | [PDF]({{ site.baseurl }}/lectures/23-interp.pdf) | [CoT Monitoring](https://arxiv.org/abs/2503.11926) <br> [Walk the Talk](https://arxiv.org/abs/2504.14150) <br> [Do Llamas Work in English](https://aclanthology.org/2024.acl-long.820/) <br> [LMs Represent Space and Time](https://arxiv.org/abs/2310.02207) <br> [Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html) <br> [ROME](https://arxiv.org/abs/2202.05262) | - |
 | 24 | Nov 25 | Guest Lecture - Caleb Ziems | - | [Caleb's website](https://calebziems.com/) | - | 
 | 25 | Nov 30 | **In-Class Assignment II** | - | Covers Oct 5 to Nov 23's materials. | - | 
-| 26 | Dec 2 | Multimodality | TBD | - | - | 
+| 26 | Dec 2 | Multimodality | [Vision Transformer](https://arxiv.org/abs/2010.11929) <br> [CLIP](https://arxiv.org/abs/2103.00020) <br> [LLaVA](https://llava-vl.github.io/) <br> [Molmo](https://arxiv.org/abs/2409.17146) | - | - | 
 | 27 | Dec 7 | Safety, Societal Impact, & Fairness | TBD | - | Final Project Report due Dec 7 | 
 | 28 | Dec 9 | **Poster Session** | - | - | Poster due Dec 9 | 
